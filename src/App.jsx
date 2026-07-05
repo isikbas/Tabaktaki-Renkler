@@ -1,4 +1,4 @@
-useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { Droplet, Plus, X, ChefHat, Calculator, Trash2, Bell, BellOff, Check, ChevronRight } from "lucide-react";
 
 const INK = "#1E2A22";
